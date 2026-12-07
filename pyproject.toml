@@ -1,0 +1,32 @@
+[project]
+name = "kraken-pulse-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "asyncpg>=0.32.0",
+    "fastapi>=0.165.1",
+    "feedparser>=6.0.14",
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "openai>=3.65.0",
+    "pgvector>=0.5.1",
+    "pydantic-settings>=2.16.4",
+    "redis>=8.2.0",
+    "uvicorn>=0.55.0",
+    "websockets>=17.4",
+]
+
+[project.scripts]
+kraken-pulse-ai = "kraken_pulse_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
